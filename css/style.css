@@ -492,3 +492,40 @@ h3 {
     grid-template-columns: 1fr;
   }
 }
+
+.education-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.education-logo {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.education-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.education-info {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .education-logo {
+    width: 72px;
+    height: 72px;
+  }
+}
